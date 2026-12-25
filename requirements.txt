@@ -1,0 +1,23 @@
+# Core LangGraph & LangChain framework
+langgraph>=0.3.0
+langgraph-checkpoint-sqlite>=2.0.0
+langchain-core>=0.3.0
+
+# Multi-provider LLM integrations (Gemini default + OpenAI & Groq optional fallbacks)
+langchain-google-genai>=2.0.0
+langchain-openai>=0.3.0
+langchain-groq>=0.2.0
+
+# Tools: live web search & webpage extraction
+ddgs>=7.0.0
+httpx>=0.27.0
+beautifulsoup4>=4.12.0
+
+# Configuration, validation, CLI & Web UI
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+rich>=13.7.0
+streamlit>=1.38.0
+
+# Automated testing
+pytest>=8.0.0
